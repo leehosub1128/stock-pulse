@@ -1,0 +1,26 @@
+.revision-comparison { margin: 1rem 0; padding: 1rem; border: 1px solid #516176; border-radius: 12px; }
+.revision-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
+.revision-columns > div { min-width: 0; padding: .8rem; background: #101820; border-radius: 8px; }
+.revision-comparison h5, .revision-comparison h6 { font-size: .95rem; margin: .7rem 0; }
+.revision-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; tab-size: 4; }
+.revision-comparison del { color: #ffd5da; background: #672b38; text-decoration: line-through; }
+.revision-comparison ins { color: #c9ffe2; background: #17513a; text-decoration: underline; }
+@media (max-width: 650px) { .revision-columns { grid-template-columns: 1fr; } }
+.revision-navigation { position: sticky; top: 0; z-index: 2; padding: .7rem; background: #18232e; border: 1px solid #516176; border-radius: 8px; }
+.revision-navigation label { display: flex; align-items: center; gap: .5rem; }
+.revision-navigation input { width: auto; }
+.revision-change { margin: 1rem 0; padding: .5rem; border: 1px solid #516176; border-radius: 8px; }
+.revision-comparison .active-change, .revision-change.selected-change { outline: 2px solid #f4d575; outline-offset: 3px; }
+.revision-change:focus { outline: 2px solid #f4d575; }
+.revision-comparison .revision-search-hit { background: #ffe17d; color: #201a09; border-radius: 2px; }
+.revision-search { flex-basis: 100%; }
+.revision-search input { min-width: 0; max-width: 100%; }
+.revision-navigation { max-height: 30vh; overflow: auto; }
+.revision-comparison .selected-result { outline: 2px solid #ffffff; outline-offset: 2px; }
+.revision-results { margin: 1rem 0; }
+.revision-results ol { max-height: 18rem; overflow: auto; padding: .4rem .4rem .4rem 2rem; }
+.revision-results li { margin: .4rem 0; }
+.revision-results button { text-align: left; white-space: normal; overflow-wrap: anywhere; }
+.revision-results li button { width: 100%; }
+.revision-results strong, .revision-results li span { display: block; }
+.revision-results button[aria-current=true] { border-color: #f4d575; }
