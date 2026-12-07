@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "백엔드 실행", "type": "shell", "command": "powershell", "args": ["-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/start-backend.ps1"], "problemMatcher": [], "presentation": {"panel": "dedicated"}},
+    {"label": "프론트엔드 실행", "type": "shell", "command": "npm.cmd", "args": ["run", "dev"], "options": {"cwd": "${workspaceFolder}/frontend"}, "problemMatcher": [], "presentation": {"panel": "dedicated"}}
+  ]
+}
